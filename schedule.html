@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>k
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#000000">
+    
+    <link rel="stylesheet" href="style1.css">
+  
+
+    <nav class="top-nav">
+        <a href="/">Главная</a>
+         <a href="/schedule.html">Расписание</a>
+        <a href="/rules.html">Правила посещения</a>
+    </nav>
+    <div class="container">
+        <header>
+            <h1 class="logo pulse">ORG FEST 2026</h1>
+            <p class="subtitle">Крупнейший фестиваль. 2 дня, более 30 артистов.</p>
+            
+            <div class="festival-info">
+                <div class="info-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div class="info-text">
+                        <div class="info-label">ДАТЫ ПРОВЕДЕНИЯ</div>
+                        <div class="info-value">25-26 апреля 2026</div>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="info-text">
+                        <div class="info-label">МЕСТО ПРОВЕДЕНИЯ</div>
+                        <div class="info-value">MTS LIVE ХОЛЛ</div>
+                    </div>
+                </div>
+               
+            </div>
+        </header>
+        
+        <div class="tabs">
+            <div class="tab active" onclick="showDay('day1')">25.04 - Суббота</div>
+            <div class="tab" onclick="showDay('day2')">26.04 - Воскресенье</div>
+        </div>
+        
+        <div class="schedule-container">
+            <!-- День 1 -->
+            <div class="day-schedule" id="day1">
+                <div class="day-header">
+                    <h2 class="day-title">Открытие фестиваля</h2>
+                    <div class="day-date">Суббота, 25 апреля 2026</div>
+                </div>
+                <div class="events-list">
+                    <div class="event">
+                        <div class="event-time">13:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Запуск гостей</h3>
+                            <div class="event-artist">Начало входа на территорию фестиваля</div>
+                            <span class="event-location">Все входы</span>
+                        </div>
+                    </div>
+                    <div class="event highlight">
+                        <div class="event-time">15:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Церемония открытия</h3>
+                            <div class="event-artist">Организаторы фестиваля</div>
+                            <span class="event-location">Главная сцена</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">15:30</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Техно-волна</h3>
+                            <div class="event-artist">DJ Vector, Anna Electron</div>
+                            <span class="event-location">Сцена "Энергия"</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">18:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Бит-эксперимент</h3>
+                            <div class="event-artist">Synth Pioneers</div>
+                            <span class="event-location">Лаборатория звука</span>
+                        </div>
+                    </div>
+                    <div class="event highlight">
+                        <div class="event-time">20:30</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Ночной драйв</h3>
+                            <div class="event-artist">Plasma, Cyber DJ</div>
+                            <span class="event-location">Главная сцена</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">23:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Завершение первого дня</h3>
+                            <div class="event-artist">Окончание программы</div>
+                            <span class="event-location">Все сцены</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- День 2 -->
+            <div class="day-schedule" id="day2" style="display: none;">
+                <div class="day-header">
+                    <h2 class="day-title">Пик фестиваля</h2>
+                    <div class="day-date">Воскресенье, 26 апреля 2026</div>
+                </div>
+                <div class="events-list">
+                    <div class="event">
+                        <div class="event-time">13:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Запуск гостей</h3>
+                            <div class="event-artist">Начало входа на территорию фестиваля</div>
+                            <span class="event-location">Все входы</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">15:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Дневной сет</h3>
+                            <div class="event-artist">Sunrise Collective</div>
+                            <span class="event-location">Сцена "Энергия"</span>
+                        </div>
+                    </div>
+                    <div class="event highlight">
+                        <div class="event-time">17:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Живое выступление</h3>
+                            <div class="event-artist">Neon Dreams Live</div>
+                            <span class="event-location">Главная сцена</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">18:30</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Бас-экспедиция</h3>
+                            <div class="event-artist">Bass Mechanics</div>
+                            <span class="event-location">Сцена "Глубина"</span>
+                        </div>
+                    </div>
+                    <div class="event highlight">
+                        <div class="event-time">20:30</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Хэдлайнер: Cosmic Pulse</h3>
+                            <div class="event-artist">Специальный гость из Берлина</div>
+                            <span class="event-location">Главная сцена</span>
+                        </div>
+                    </div>
+                    <div class="event highlight">
+                        <div class="event-time">22:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Гранд-финале</h3>
+                            <div class="event-artist">Все участники фестиваля</div>
+                            <span class="event-location">Главная сцена</span>
+                        </div>
+                    </div>
+                    <div class="event">
+                        <div class="event-time">23:00</div>
+                        <div class="event-details">
+                            <h3 class="event-title">Окончание фестиваля</h3>
+                            <div class="event-artist">Фейерверк и прощание</div>
+                            <span class="event-location">Все площадки</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showDay(dayId) {
+            // Скрыть все дни
+            document.querySelectorAll('.day-schedule').forEach(day => {
+                day.style.display = 'none';
+            });
+            
+            // Показать выбранный день
+            document.getElementById(dayId).style.display = 'block';
+            
+            // Обновить активную вкладку
+            document.querySelectorAll('.tab').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Установить активную вкладку в зависимости от выбранного дня
+            if (dayId === 'day1') {
+                document.querySelectorAll('.tab')[0].classList.add('active');
+            } else if (dayId === 'day2') {
+                document.querySelectorAll('.tab')[1].classList.add('active');
+            }
+        }
+        
+        // Инициализация - показать первый день
+        document.addEventListener('DOMContentLoaded', function() {
+            showDay('day1');
+        });
+    </script>
+</body>
+</html>
